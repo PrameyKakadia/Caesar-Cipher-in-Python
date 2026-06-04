@@ -1,0 +1,190 @@
+[2026-06-03 21:17:37] INFO - Encrypting message with shift=5
+[2026-06-03 21:17:37] INFO - Plaintext : prameykakadia
+[2026-06-03 21:17:37] INFO - Ciphertext: uwfrjdpfpfinf
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=13
+[2026-06-03 21:17:44] INFO - Plaintext : The quick brown fox jumps over the lazy dog
+[2026-06-03 21:17:44] INFO - Ciphertext: Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] WARNING - [VULNERABILITY] Brute-force attack initiated on ciphertext.
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-1
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Ftq cguow ndaiz raj vgybe ahqd ftq xmlk pas
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-2
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Esp bftnv mczhy qzi ufxad zgpc esp wlkj ozr
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-3
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Dro aesmu lbygx pyh tewzc yfob dro vkji nyq
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-4
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Cqn zdrlt kaxfw oxg sdvyb xena cqn ujih mxp
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-5
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Bpm ycqks jzwev nwf rcuxa wdmz bpm tihg lwo
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-6
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Aol xbpjr iyvdu mve qbtwz vcly aol shgf kvn
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-7
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Znk waoiq hxuct lud pasvy ubkx znk rgfe jum
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-8
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Ymj vznhp gwtbs ktc ozrux tajw ymj qfed itl
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-9
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Xli uymgo fvsar jsb nyqtw sziv xli pedc hsk
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-10
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Wkh txlfn eurzq ira mxpsv ryhu wkh odcb grj
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-11
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Vjg swkem dtqyp hqz lworu qxgt vjg ncba fqi
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-12
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Uif rvjdl cspxo gpy kvnqt pwfs uif mbaz eph
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-13
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: The quick brown fox jumps over the lazy dog
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-14
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Sgd pthbj aqnvm enw itlor nudq sgd kzyx cnf
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-15
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Rfc osgai zpmul dmv hsknq mtcp rfc jyxw bme
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-16
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Qeb nrfzh yoltk clu grjmp lsbo qeb ixwv ald
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-17
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Pda mqeyg xnksj bkt fqilo kran pda hwvu zkc
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-18
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Ocz lpdxf wmjri ajs ephkn jqzm ocz gvut yjb
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-19
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Nby kocwe vliqh zir dogjm ipyl nby futs xia
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-20
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Max jnbvd ukhpg yhq cnfil hoxk max etsr whz
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-21
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Lzw imauc tjgof xgp bmehk gnwj lzw dsrq vgy
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-22
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Kyv hlztb sifne wfo aldgj fmvi kyv crqp ufx
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-23
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Jxu gkysa rhemd ven zkcfi eluh jxu bqpo tew
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-24
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Iwt fjxrz qgdlc udm yjbeh dktg iwt apon sdv
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-25
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Hvs eiwqy pfckb tcl xiadg cjsf hvs zonm rcu
+[2026-06-03 21:17:44] WARNING - [VULNERABILITY] All 25 shifts tested. Key space exhausted.
+[2026-06-03 21:17:44] WARNING - [VULNERABILITY] Frequency analysis attack initiated.
+[2026-06-03 21:17:44] INFO - Most frequent ciphertext letter: 'B'
+[2026-06-03 21:17:44] WARNING - [VULNERABILITY] Estimated shift via frequency analysis: 23
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-23
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Jxu gkysa rhemd ven zkcfi eluh jxu bqpo tew
+[2026-06-03 21:17:44] INFO - Frequency-analysis recovered text: Jxu gkysa rhemd ven zkcfi eluh jxu bqpo tew
+[2026-06-03 21:17:44] INFO - Decrypting ciphertext with shift=23
+[2026-06-03 21:17:44] INFO - Encrypting message with shift=-23
+[2026-06-03 21:17:44] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:17:44] INFO - Ciphertext: Jxu gkysa rhemd ven zkcfi eluh jxu bqpo tew
+[2026-06-03 21:17:44] INFO - Recovered Plaintext: Jxu gkysa rhemd ven zkcfi eluh jxu bqpo tew
+[2026-06-03 21:18:06] INFO - Encrypting message with shift=25
+[2026-06-03 21:18:06] INFO - Plaintext : ssf9070324789bfjkasfjbashjfbhasfawfdhjslahdfawjfgwhdih289472947-237-14123745fjhshefhWOL
+[2026-06-03 21:18:06] INFO - Ciphertext: rre9070324789aeijzreiazrgieagzrezvecgirkzgcezviefvgchg289472947-237-14123745eigrgdegVNK
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=13
+[2026-06-03 21:18:24] INFO - Plaintext : The quick brown fox jumps over the lazy dog
+[2026-06-03 21:18:24] INFO - Ciphertext: Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] WARNING - [VULNERABILITY] Brute-force attack initiated on ciphertext.
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-1
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Ftq cguow ndaiz raj vgybe ahqd ftq xmlk pas
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-2
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Esp bftnv mczhy qzi ufxad zgpc esp wlkj ozr
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-3
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Dro aesmu lbygx pyh tewzc yfob dro vkji nyq
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-4
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Cqn zdrlt kaxfw oxg sdvyb xena cqn ujih mxp
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-5
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Bpm ycqks jzwev nwf rcuxa wdmz bpm tihg lwo
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-6
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Aol xbpjr iyvdu mve qbtwz vcly aol shgf kvn
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-7
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Znk waoiq hxuct lud pasvy ubkx znk rgfe jum
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-8
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Ymj vznhp gwtbs ktc ozrux tajw ymj qfed itl
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-9
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Xli uymgo fvsar jsb nyqtw sziv xli pedc hsk
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-10
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Wkh txlfn eurzq ira mxpsv ryhu wkh odcb grj
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-11
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Vjg swkem dtqyp hqz lworu qxgt vjg ncba fqi
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-12
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Uif rvjdl cspxo gpy kvnqt pwfs uif mbaz eph
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-13
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: The quick brown fox jumps over the lazy dog
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-14
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Sgd pthbj aqnvm enw itlor nudq sgd kzyx cnf
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-15
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Rfc osgai zpmul dmv hsknq mtcp rfc jyxw bme
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-16
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Qeb nrfzh yoltk clu grjmp lsbo qeb ixwv ald
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-17
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Pda mqeyg xnksj bkt fqilo kran pda hwvu zkc
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-18
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Ocz lpdxf wmjri ajs ephkn jqzm ocz gvut yjb
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-19
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Nby kocwe vliqh zir dogjm ipyl nby futs xia
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-20
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Max jnbvd ukhpg yhq cnfil hoxk max etsr whz
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-21
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Lzw imauc tjgof xgp bmehk gnwj lzw dsrq vgy
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-22
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Kyv hlztb sifne wfo aldgj fmvi kyv crqp ufx
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-23
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Jxu gkysa rhemd ven zkcfi eluh jxu bqpo tew
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-24
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Iwt fjxrz qgdlc udm yjbeh dktg iwt apon sdv
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-25
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Hvs eiwqy pfckb tcl xiadg cjsf hvs zonm rcu
+[2026-06-03 21:18:24] WARNING - [VULNERABILITY] All 25 shifts tested. Key space exhausted.
+[2026-06-03 21:18:24] WARNING - [VULNERABILITY] Frequency analysis attack initiated.
+[2026-06-03 21:18:24] INFO - Most frequent ciphertext letter: 'B'
+[2026-06-03 21:18:24] WARNING - [VULNERABILITY] Estimated shift via frequency analysis: 23
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-23
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Jxu gkysa rhemd ven zkcfi eluh jxu bqpo tew
+[2026-06-03 21:18:24] INFO - Frequency-analysis recovered text: Jxu gkysa rhemd ven zkcfi eluh jxu bqpo tew
+[2026-06-03 21:18:24] INFO - Decrypting ciphertext with shift=23
+[2026-06-03 21:18:24] INFO - Encrypting message with shift=-23
+[2026-06-03 21:18:24] INFO - Plaintext : Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+[2026-06-03 21:18:24] INFO - Ciphertext: Jxu gkysa rhemd ven zkcfi eluh jxu bqpo tew
+[2026-06-03 21:18:24] INFO - Recovered Plaintext: Jxu gkysa rhemd ven zkcfi eluh jxu bqpo tew
